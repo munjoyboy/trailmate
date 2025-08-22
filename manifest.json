@@ -1,0 +1,16 @@
+
+{
+  "name": "TrailMate",
+  "short_name": "TrailMate",
+  "start_url": "./trailmate_webapp.html",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "description": "Find hikes near Portland, Maine",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
